@@ -34,3 +34,21 @@ header {
     }
   }
 }
+@media (max-width: 767px) {
+  header {
+    margin: 20px auto 27px;
+
+    img {
+      width: 145px;
+    }
+
+    nav {
+      gap: 26px;
+
+      a {
+        font-size: 12px;
+        text-transform: uppercase;
+      }
+    }
+  }
+}

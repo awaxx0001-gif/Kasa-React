@@ -22,3 +22,13 @@ footer {
     text-align: center;
   }
 }
+@media (max-width: 767px) {
+  footer {
+    gap: 15px;
+
+    p {
+      font-size: 12px;
+      max-width: 135px;
+    }
+  }
+}
