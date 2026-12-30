@@ -1,0 +1,153 @@
+.property-info {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.property-title {
+  color: #ff6060;
+  font-size: 36px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.property-location {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 5px 0 20px;
+}
+
+.property-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.property-tag {
+  background-color: #ff6060;
+  color: #ffffff;
+  border-radius: 10px;
+  min-width: 115px;
+  padding: 5px 15px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .property-info {
+    margin-top: 15px;
+  }
+
+  .property-title {
+    font-size: 18px;
+  }
+
+  .property-location {
+    font-size: 14px;
+    margin: 5px 0 10px;
+  }
+
+  .property-tag {
+    min-width: 84px;
+    border-radius: 5px;
+    font-size: 10px;
+    padding: 4px 10px;
+  }
+}
+.property-host {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.host-name {
+  color: #ff6060;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: right;
+  max-width: 90px;
+  margin: 0;
+}
+
+.host-picture {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .property-host {
+    margin-top: 16px;
+  }
+
+  .host-name {
+    font-size: 12px;
+    max-width: 60px;
+  }
+
+  .host-picture {
+    width: 32px;
+    height: 32px;
+  }
+}
+.property-host-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.property-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  img {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 767px) {
+  .property-host-rating {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .property-host {
+    margin-top: 0;
+  }
+
+  .property-rating {
+    gap: 5px;
+
+    img {
+      width: 18px;
+      height: 18px;
+    }
+  }
+}
+.property-details {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 767px) {
+  .property-info {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .property-details,
+  .property-host-rating {
+    width: 100%;
+  }
+}
